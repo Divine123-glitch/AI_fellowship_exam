@@ -49,37 +49,40 @@ while True:
             
             print("Error: Answer is too large.")
 
+calculator()
 
 
 
 
-# # Question 2:
-# while True:
-#     user_input = input("Enter a number (or type 'exit' to quit): ")
-#     if user_input == "exit":
-#         print("Goodbye!")
-#         break
-#     else:
-#         num = int(user_input)
+
+# Question 2:
+while True:
+    user_input = input("Enter a number (or type 'exit' to quit): ")
+    if user_input == "exit":
+        print("Goodbye!")
+        break
+    else:
+        num = int(user_input)
     
-#     if num % 2 == 0:
-#         print("The number is even")
-#     else:
-#         print("The number is odd")
+    if num % 2 == 0:
+        print("The number is even")
+    else:
+        print("The number is odd")
 
 
 
-# # Question 3:
-# while True:
-#     voter = input("Enter your age (or type 'exit' to quit): ")
-#     if voter == "exit":
-#         print("Goodbye!")
-#         break
-#     try:
-#         age = int(voter) 
-#         if age >= 18:
-#             print("You can vote")
-#         else:
-#             print("You cannot vote")
-#     except:
-#         print("Invalid input")
+
+# Question 3:
+while True:
+    voter = input("Enter your age (or type 'exit' to quit): ")
+    if voter == "exit":
+        print("Goodbye!")
+        break
+    try:
+        age = int(voter) 
+        if age >= 18:
+            print("You can vote")
+        else:
+            print("You cannot vote")
+    except:
+        print("Invalid input")
